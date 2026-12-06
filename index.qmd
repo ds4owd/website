@@ -1,0 +1,75 @@
+---
+title: "data science for openwashdata"
+subtitle: "A free online course in data science with R for the water, sanitation and hygiene sector"
+toc: true
+---
+
+data science for openwashdata is a free online course of the [openwashdata community](https://openwashdata.org/). It teaches people who work with data in the water, sanitation and hygiene (WASH) sector to analyse and share their data with R, Git, GitHub and Quarto. Each learner brings a dataset and finishes the course with a capstone project on it.
+
+This page describes the course as a whole. Each iteration of the course has a website of its own with the slides, assignments and readings.
+
+## Iterations
+
+| Iteration | Dates | Instructors | Website | Source |
+|---|---|---|---|---|
+| ds4owd-001 | 2023-10-31 to 2024-02-20 | Lars Schöbitz, Mian Zhong, Sophia Skorik | <https://ds4owd-001.github.io/website/> | <https://github.com/ds4owd-001/website> |
+| ds4owd-002 | 2025-09-11 to 2025-12-18 | Lars Schöbitz, Adriana Clavijo Daza, Nicolò Massari | <https://ds4owd-002.github.io/website/> | <https://github.com/ds4owd-002/website> |
+
+## Who the course is for
+
+The course is for people who:
+
+- are connected to the WASH sector, which includes public health, solid waste management and global health engineering
+- can join 9 to 10 live modules of 2.5 hours each on Zoom
+- can spend another 2 to 3 hours per week on readings and exercises
+- have a dataset of their own or of their organisation that they are interested in sharing with the public
+
+No programming experience is needed. The course runs on Posit Cloud, so learners do not install any software.
+
+## How the course is taught
+
+- Live modules with participatory live coding: the instructor writes code and the learners write along.
+- Publicly available data on waste management, air quality and sanitation in all exercises.
+- A quiz and at least one homework assignment per module, submitted through GitHub.
+- Office hours between the modules.
+- A capstone project on the learner's own dataset, written as a Quarto document and submitted through GitHub.
+- A graduation event where learners present their capstone projects.
+
+## Modules
+
+| Module | Topic |
+|---|---|
+| 1 | Welcome and get ready for the course |
+| 2 | Data science lifecycle and exploratory data analysis using visualization |
+| 3 | Data transformation with dplyr |
+| 4 | Data import and data organization in spreadsheets |
+| 5 | Conditions, dates and tables |
+| 6 | Data types, vectors and for loops |
+| 7 | Pivoting and joining data |
+| 8 | Creating and publishing scholarly articles with Quarto and GitHub Pages |
+| Bonus | Use of AI for coding support (since ds4owd-002) |
+| Capstone | Capstone project on the learner's own data |
+| Graduation | Graduation of the openwashdata academy |
+
+## Learning goals
+
+1. Use a common set of data science tools (R, RStudio IDE, Git, GitHub, tidyverse, Quarto) to analyse data and communicate the results.
+2. Produce reproducible documents with Quarto, with citations, figures and tables.
+3. Share data and code openly, following good practice for reproducibility and collaboration.
+4. Complete a project on real data that shows these skills.
+
+## Cite the course
+
+Schöbitz, L., Zhong, M., Skorik, S., Clavijo Daza, A., & Massari, N. (2026). data science for openwashdata (v1.0.0). Zenodo.
+
+The DOI is added here after the first release. It is one DOI for the course as a whole and stays the same for all iterations.
+
+## Licence
+
+The course material is available under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+The layout of the iteration websites and their naming convention are based on [STA 210 at Duke University (Spring 2022)](https://github.com/sta210-s22/website) by Mine Çetinkaya-Rundel.
+
+## Funding
+
+This course is part of the [openwashdata project](https://openwashdata.org/), supported by the [Open Research Data Program of the ETH Board](https://ethrat.ch/en/eth-domain/open-research-data/). It is developed and hosted by the [Global Health Engineering group at ETH Zurich](https://ghe.ethz.ch/).

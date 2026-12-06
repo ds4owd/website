@@ -1,0 +1,35 @@
+# Course page of data science for openwashdata. One page for the first
+# release; cohort profiles in the gitklar model come with ds4owd-003.
+
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+
+website:
+  title: "data science for openwashdata"
+  description: "A free online course in data science with R for the water, sanitation and hygiene sector."
+  site-url: https://ds4owd.github.io/website/
+  repo-url: https://github.com/ds4owd/website
+  search: false
+  navbar:
+    right:
+      - icon: github
+        href: https://github.com/ds4owd/website
+        aria-label: GitHub
+  page-footer:
+    left: |
+      This course is part of the [openwashdata project](https://openwashdata.org/), supported by the
+      [Open Research Data Program of the ETH Board](https://ethrat.ch/en/eth-domain/open-research-data/).
+    right: "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    link-external-newwindow: true
+    include-in-header:
+      # Plausible analytics, no cookies
+      - text: |
+          <script defer data-domain="ds4owd.github.io/website" src="https://plausible.io/js/script.js"></script>

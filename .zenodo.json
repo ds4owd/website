@@ -1,0 +1,49 @@
+{
+  "title": "data science for openwashdata",
+  "upload_type": "lesson",
+  "description": "<p>data science for openwashdata is a free online course of the openwashdata community. It teaches people who work with data in the water, sanitation and hygiene (WASH) sector to analyse and share their data with R, Git, GitHub and Quarto. Each learner brings a dataset and finishes the course with a capstone project on it.</p><p>The course was first taught from October 2023 to February 2024 (ds4owd-001) and a second time from September to December 2025 (ds4owd-002). This record describes the course as a whole: the modules, the learning goals and the list of iterations with the links to their websites. It is the canonical citation of the course for all iterations.</p>",
+  "creators": [
+    {
+      "name": "Schöbitz, Lars",
+      "affiliation": "Global Health Engineering, ETH Zurich",
+      "orcid": "0000-0003-2196-5015"
+    },
+    {
+      "name": "Zhong, Mian"
+    },
+    {
+      "name": "Skorik, Sophia"
+    },
+    {
+      "name": "Clavijo Daza, Adriana"
+    },
+    {
+      "name": "Massari, Nicolò"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "open educational resources",
+    "data science",
+    "R",
+    "tidyverse",
+    "Quarto",
+    "water, sanitation and hygiene",
+    "open data",
+    "openwashdata"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ds4owd-001.github.io/website/",
+      "relation": "hasPart",
+      "resource_type": "lesson"
+    },
+    {
+      "identifier": "https://ds4owd-002.github.io/website/",
+      "relation": "hasPart",
+      "resource_type": "lesson"
+    }
+  ]
+}

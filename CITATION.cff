@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "data science for openwashdata"
+abstract: "data science for openwashdata is a free online course of the openwashdata community. It teaches people who work with data in the water, sanitation and hygiene (WASH) sector to analyse and share their data with R, Git, GitHub and Quarto. The course was first taught from October 2023 to February 2024 and a second time from September to December 2025. Each learner brings a dataset and finishes the course with a capstone project on it."
+authors:
+  - family-names: "Schöbitz"
+    given-names: "Lars"
+    orcid: "https://orcid.org/0000-0003-2196-5015"
+    affiliation: "Global Health Engineering, ETH Zurich"
+  - family-names: "Zhong"
+    given-names: "Mian"
+  - family-names: "Skorik"
+    given-names: "Sophia"
+  - family-names: "Clavijo Daza"
+    given-names: "Adriana"
+  - family-names: "Massari"
+    given-names: "Nicolò"
+version: "1.0.0"
+date-released: "2026-12-10"
+url: "https://ds4owd.github.io/website/"
+repository-code: "https://github.com/ds4owd/website"
+license: "CC-BY-4.0"
+keywords:
+  - open-educational-resources
+  - data-science
+  - r
+  - tidyverse
+  - quarto
+  - water-sanitation-hygiene
+  - open-data
+  - openwashdata
