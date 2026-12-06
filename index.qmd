@@ -12,8 +12,8 @@ This page describes the course as a whole. Each iteration of the course has a we
 
 | Iteration | Dates | Instructors | Website | Source |
 |---|---|---|---|---|
-| ds4owd-001 | 2023-10-31 to 2024-02-20 | Lars Schöbitz, Mian Zhong, Sophia Skorik | <https://ds4owd-001.github.io/website/> | <https://github.com/ds4owd-001/website> |
-| ds4owd-002 | 2025-09-11 to 2025-12-18 | Lars Schöbitz, Adriana Clavijo Daza, Nicolò Massari | <https://ds4owd-002.github.io/website/> | <https://github.com/ds4owd-002/website> |
+| ds4owd-001 | 2023-10-31 to 2024-02-20 | Lars Schöbitz, Mian Zhong, Sophia Skorik | [Website](https://ds4owd-001.github.io/website/) | [Repository](https://github.com/ds4owd-001/website) |
+| ds4owd-002 | 2025-09-11 to 2025-12-18 | Lars Schöbitz, Adriana Clavijo Daza, Nicolò Massari | [Website](https://ds4owd-002.github.io/website/) | [Repository](https://github.com/ds4owd-002/website) |
 
 ## Who the course is for
 
