@@ -12,8 +12,12 @@ website:
   description: "A free online course in data science with R for the water, sanitation and hygiene sector."
   site-url: https://ds4owd.github.io/website/
   repo-url: https://github.com/ds4owd/website
+  favicon: _brand/logos/OWD-logo-18.png
   search: false
   navbar:
+    logo: _brand/logos/OWD-logo-16.png
+    logo-alt: openwashdata
+    logo-href: https://openwashdata.org/
     right:
       - icon: github
         href: https://github.com/ds4owd/website
@@ -26,7 +30,9 @@ website:
 
 format:
   html:
-    theme: cosmo
+    # openwashdata brand, mirrored into _brand/ with
+    # `quarto use brand openwashdata/brand`
+    theme: [cosmo, brand]
     toc: true
     link-external-newwindow: true
     include-in-header:
