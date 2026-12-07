@@ -60,9 +60,9 @@ No programming experience is needed. The course runs on Posit Cloud, so learners
 
 ## Cite the course
 
-Schöbitz, L., Zhong, M., Skorik, S., Clavijo Daza, A., & Massari, N. (2026). data science for openwashdata (v1.0.0). Zenodo.
+Schöbitz, L., Zhong, M., Skorik, S., Clavijo Daza, A., & Massari, N. (2026). data science for openwashdata (v1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.24919703>
 
-The DOI is added here after the first release. It is one DOI for the course as a whole and stays the same for all iterations.
+This is one DOI for the course as a whole. It stays the same for all iterations and always leads to the latest version.
 
 ## Licence
 

@@ -1,5 +1,7 @@
 # data science for openwashdata
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919703.svg)](https://doi.org/10.5281/zenodo.24919703)
+
 A free online course of the [openwashdata community](https://openwashdata.org/). It teaches people who work with data in the water, sanitation and hygiene (WASH) sector to analyse and share their data with R, Git, GitHub and Quarto.
 
 Course page: <https://ds4owd.github.io/website/>
@@ -15,9 +17,9 @@ This repository is the central repository of the course. It holds the course pag
 
 ## Cite the course
 
-Schöbitz, L., Zhong, M., Skorik, S., Clavijo Daza, A., & Massari, N. (2026). data science for openwashdata (v1.0.0). Zenodo.
+Schöbitz, L., Zhong, M., Skorik, S., Clavijo Daza, A., & Massari, N. (2026). data science for openwashdata (v1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.24919703>
 
-The DOI is added here after the first release. It is one DOI for the course as a whole and stays the same for all iterations. The metadata is in `CITATION.cff`.
+This is one DOI for the course as a whole. It stays the same for all iterations and always leads to the latest version. The metadata is in `CITATION.cff`.
 
 ## Build the course page
 
