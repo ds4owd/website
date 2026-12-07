@@ -21,6 +21,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-8421-930X"
 version: "1.0.0"
 date-released: "2026-12-07"
+doi: "10.5281/zenodo.24919703"
 url: "https://ds4owd.github.io/website/"
 repository-code: "https://github.com/ds4owd/website"
 license: "CC-BY-4.0"
